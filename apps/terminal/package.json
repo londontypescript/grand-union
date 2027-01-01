@@ -16,15 +16,15 @@
     "@lts/vocabulary": "workspace:*",
     "ink": "catalog:",
     "react": "catalog:",
-    "ssh2": "1.17.0"
+    "ssh2": "2.0.0"
   },
   "devDependencies": {
-    "@types/node": "24.13.6",
+    "@types/node": "24.19.5",
     "@types/react": "catalog:",
     "@types/ssh2": "1.15.6",
     "@xterm/headless": "6.0.0",
     "ink-testing-library": "4.0.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "catalog:"
   }
 }
